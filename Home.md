@@ -7,3 +7,15 @@ I used my skills as an amateur python developer to produce a rudimentary termina
 Eventually, I wanted the party to have access to this information, so I looked into the "discord" python package and API to make DAC able to send messages to our D&D group's Discord Server.
 
 On this wiki you can find various development notes and explanations for DAC, feel free to browse!
+
+## How To Run
+DAC was programmed to run on Unix-Like operating Systems and will not run on Windows Systems. See the [Windows Port Milestone](https://github.com/users/Jynx972/projects/3/views/1?filterQuery=milestone%3A%22Windows+Port%22) in the [Dacca Tracca Project](https://github.com/users/Jynx972/projects/3) for all tasks working towards a Windows Port.
+DAC is also entirely self-hosted, therefore in order to use him you will need to create your own application in the [Discord Developer Portal](https://discord.com/developers/home).  
+You will need to copy the token generated for your application and paste it as the first line in the "tokenfile" file.  
+You should then be able to invite your bot to your desired server (provided you have the permissions to) and run the "dac_main.py" file from a terminal with Python 3.12.
+### Dependencies
+You will need the following minimum package versions installed to run DAC:
+| Package    | Min Version |
+| ---------- | ----------- |
+| discord.py | 2.3.2       |
+All other packages used are default Python 3.12 packages.
