@@ -18,5 +18,6 @@ You will need the following minimum package versions installed to run DAC:
 | Package    | Min Version |
 | ---------- | ----------- |
 | discord.py | 2.3.2       |
+| PyYAML     | 6.0.2       |
 
 All other packages used are default Python 3.12 packages.
